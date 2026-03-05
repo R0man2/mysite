@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Тест</title>
+<link rel="stylesheet" href="style.css">
+
+<script>
+
+function checkTest(){
+
+let score=0;
+
+if(document.getElementById("q1b").checked) score++;
+if(document.getElementById("q2a").checked) score++;
+
+alert("Ваш результат: "+score+" з 2");
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<header>
+<h1>Тест з теми "Авторське право"</h1>
+</header>
+
+<nav>
+<a href="index.html">Головна</a>
+<a href="video.html">Відео</a>
+<a href="test.html">Тест</a>
+</nav>
+
+<div class="container">
+
+<h3>1. Що захищає авторське право?</h3>
+
+<input type="radio" name="q1"> Погоду<br>
+<input type="radio" name="q1" id="q1b"> Твори автора<br>
+<input type="radio" name="q1"> Будинки<br>
+
+<br>
+
+<h3>2. Що потрібно зробити перед використанням чужого твору?</h3>
+
+<input type="radio" name="q2" id="q2a"> Вказати автора<br>
+<input type="radio" name="q2"> Нічого<br>
+<input type="radio" name="q2"> Видалити автора<br>
+
+<br><br>
+
+<button onclick="checkTest()">Перевірити результат</button>
+
+</div>
+
+<footer>
+Навчальний тест
+</footer>
+
+</body>
+</html>
